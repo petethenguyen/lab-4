@@ -7,12 +7,34 @@
 a) Write a short article with appropriate headings in html that describes the key differences between writing in google docs and in an html document.
 b) Use an embedded stylesheet to set the default text font face to a serif font and all heading text to sans serif.
     -->
-</head>
+    <style>
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+        }
 
+        h1, h2, h3, h4, h5, h6 {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
 <body>
     <section id="1">
-        <!-- put article here -->
+        <article>
+            <h1>Google Docs vs. HTML Documents</h1>
+            <p>Google Docs and HTML documents can both hold text, but they work in very different ways.</p>
+
+            <h2>What You See vs. What You Code</h2>
+            <p>Google Docs is a "what you see is what you get" editor. You type, and the page looks finished right away. In HTML, you write tags like &lt;h1&gt; and &lt;p&gt; in code, and the browser turns them into a page.</p>
+
+            <h2>Formatting</h2>
+            <p>In Google Docs, you format text with toolbar buttons, such as bold or font size. In HTML, the tags describe what the content is, and CSS controls how it looks. This keeps content separate from presentation.</p>
+
+            <h2>Structure</h2>
+            <p>Google Docs structure is mostly visual, so a heading can just be big bold text. In HTML, headings, paragraphs and sections are real elements, which helps screen readers and search engines understand the page.</p>
+
+            <h2>Where It Is Used</h2>
+            <p>Google Docs is made for writing, sharing and printing documents. HTML is made for the web and can be opened in any browser on any device.</p>
+        </article>
     </section>
 </body>
-
 </html>
