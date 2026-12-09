@@ -8,10 +8,73 @@ Write an article using semantic markup, header, footer, main and section. In the
 Color the header with white text on a blue background, the footer with white text on a green background, the main portion with black text o a parchment colored background. 
 Make the nouns in the header and footer have a text weight of 600, while the rest of the text has a font-weight of 400.
     -->
-        
+   <style>
+        * {
+            font-weight: 400;
+        }
+
+        .noun {
+            font-weight: 600;
+        }
+
+        header {
+            color: white;
+            background-color: blue;
+            padding: 20px;
+        }
+
+        main {
+            color: black;
+            background-color: #f1e9d2;
+            padding: 20px;
+        }
+
+        footer {
+            color: white;
+            background-color: green;
+            padding: 20px;
+        }
+    </style>     
 </head>
 
 <body>
+    <article>
+        <header>
+            <h1><span class="noun">Typesetting</span>, <span class="noun">Desktop Publishing</span>, <span class="noun">HTML</span> and <span class="noun">CSS</span></h1>
+            <p>A short comparison of how <span class="noun">text</span> has been laid out over the <span class="noun">years</span>, by <span class="noun">Peter Nguyen</span></p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Old-Fashioned Typesetting</h2>
+                <p>In traditional typesetting, workers placed metal letters by hand, one at a time, into a frame to build each line of text. Spacing was added with small metal pieces, and the page was inked and pressed onto paper. It was slow, physical work, and every change meant moving real pieces of type.</p>
+            </section>
+
+            <section>
+                <h2>Desktop Publishing</h2>
+                <p>Desktop publishing programs, like Adobe InDesign, moved typesetting onto the computer. Designers can pick fonts, sizes and layouts on screen and see the result right away. Changes are fast, but the page is still made for a fixed size, such as a printed sheet or a PDF.</p>
+            </section>
+
+            <section>
+                <h2>HTML and CSS</h2>
+                <p>HTML describes what the content is, such as headings, paragraphs and sections, while CSS controls how it looks. Unlike print, a web page is not a fixed size. The same content can change to fit a phone, a laptop or a screen reader.</p>
+            </section>
+
+            <section>
+                <h2>Similarities</h2>
+                <p>All three are about arranging text so it is easy to read. They all deal with fonts, spacing, alignment and hierarchy, and many terms like "leading" and "font weight" come straight from old typesetting.</p>
+            </section>
+
+            <section>
+                <h2>Differences</h2>
+                <p>Typesetting was manual and fixed once printed. Desktop publishing is digital but still made for a fixed page. HTML and CSS separate content from presentation, so the layout is flexible, easy to update, and accessible to more people on more devices.</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 <span class="noun">Peter Nguyen</span>. Written for <span class="noun">Individual Report 2</span>.</p>
+        </footer>
+    </article>
 </body>
 
 </html>
